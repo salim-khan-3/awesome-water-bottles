@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Mineral Water",
+    "brand": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "image": "https://images.pexels.com/photos/932577/pexels-photo-932577.jpeg?_gl=1*l5fk8p*_ga*MTA5MTQ2ODIxNS4xNzU4NTM2Mjk4*_ga_8JE65Q40S6*czE3NTg1MzYyOTckbzEkZzEkdDE3NTg1MzY0NjgkajU5JGwwJGgw"
+  },
+  {
+    "id": 2,
+    "name": "Natural Spring Water",
+    "brand": "Mum",
+    "size": "1L",
+    "price": 35,
+    "image": "https://plus.unsplash.com/premium_photo-1681154819686-43fcc4dc4df3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 3,
+    "name": "Premium Drinking Water",
+    "brand": "Kinley",
+    "size": "1.5L",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1591704951890-0862b2e98acb?q=80&w=981&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 4,
+    "name": "Sparkling Water",
+    "brand": "Perrier",
+    "size": "750ml",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1571059750558-3d869522f707?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 5,
+    "name": "Alkaline Water",
+    "brand": "Evian",
+    "size": "1L",
+    "price": 150,
+    "image": "https://media.istockphoto.com/id/2184404424/photo/olive-oil-bottles-on-the-farm.jpg?s=2048x2048&w=is&k=20&c=_AONBX6QKBVwrL3hThgRp__K-fSO18KY5e5YxcN_Ot0="
+  },
+  {
+    "id": 6,
+    "name": "Glacial Water",
+    "brand": "Icelandic",
+    "size": "500ml",
+    "price": 80,
+    "image": "https://media.istockphoto.com/id/1939545065/photo/close-up-of-pouring-whiskey-or-rum-on-the-bar.jpg?s=2048x2048&w=is&k=20&c=Dm0MNDZDzB0PgpLe7EEdLdQQ5PmHmJQ70X4Udcq1h94="
+  },
+  {
+    "id": 7,
+    "name": "Luxury Mineral Water",
+    "brand": "Voss",
+    "size": "800ml",
+    "price": 200,
+    "image": "https://media.istockphoto.com/id/1784637775/photo/woman-holding-bottle-of-drink-on-light-blue-background-closeup.jpg?s=2048x2048&w=is&k=20&c=txWwHwqTFuiNHa02KAel-SZxmgJlD4BlsVgdTaR5Nqo="
+  },
+  {
+    "id": 8,
+    "name": "Pure Drinking Water",
+    "brand": "Nestlé Pure Life",
+    "size": "1.5L",
+    "price": 60,
+    "image": "https://images.unsplash.com/photo-1560847468-5eef330f455a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 9,
+    "name": "Electrolyte Water",
+    "brand": "Smartwater",
+    "size": "600ml",
+    "price": 110,
+    "image": "https://media.istockphoto.com/id/2184608239/photo/woman-drinking-water-from-the-bottle-hydrating-during-hot-summer-day.jpg?s=2048x2048&w=is&k=20&c=ytkNb5nm13Xw9jUUpibvg1QaRi5Jsls6qs-lbL136G0="
+  },
+  {
+    "id": 10,
+    "name": "Vitamin Water",
+    "brand": "Glaceau",
+    "size": "500ml",
+    "price": 90,
+    "image": "https://images.unsplash.com/photo-1574670700790-fa314ab37787?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]
